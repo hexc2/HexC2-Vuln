@@ -45,6 +45,7 @@ HexC2 靶场平台用到的漏洞环境源码集合。
 | [php-rce（CVE-2026-109619）](<php-rce（CVE-2026-109619）/>) | PHP mod_php 解析 multipart 时内存破坏 | 预认证 RCE 原语 | 80 | [进入 ↗](https://hexc2.com/laboratory/targets/30) |
 | [musl-ssh-bypass（CVE-2026-123158）](<musl-ssh-bypass（CVE-2026-123158）/>) | OpenSSH + musl 密码认证绕过 | 认证绕过 → root | 22,80 | [进入 ↗](https://hexc2.com/laboratory/targets/118) |
 | [rejetto-hfs-session-forgery（CVE-2026-61500）](<rejetto-hfs-session-forgery（CVE-2026-61500）/>) | Rejetto HFS 会话签名密钥预测 → 伪造管理员会话 → RCE | 弱随机数 → 会话伪造 | 80 | [进入 ↗](https://hexc2.com/laboratory/targets/166) |
+| [nu-html-checker-rce（GHSA-h42g-x9f9-rgvr）](<nu-html-checker-rce（GHSA-h42g-x9f9-rgvr）/>) | Nu Html Checker schema/preset 参数注入 Schematron → Saxon Java 扩展 RCE | Schema 注入 → RCE | 8888 | [进入 ↗](https://hexc2.com/laboratory/targets/167) |
 
 > 命名规则：目录名 = `英文短名（漏洞编号）`，例如 `musl-ssh-bypass（CVE-2026-123158）`。
 

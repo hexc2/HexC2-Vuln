@@ -1,0 +1,29 @@
+name: ghsa-h42g-x9f9-rgvr
+
+services:
+  vuln:
+    build:
+      context: .
+      args:
+        VNU_VERSION: "26.12.17"
+    image: hexc2/ghsa-h42g-x9f9-rgvr:1.0
+    environment:
+      - LAB_FLAG=${LAB_FLAG:-hexc2{verify-local-0000}}
+    ports:
+      # 只绑回环：有漏洞的校验服务不要暴露到公网
+      - "127.0.0.1:28190:8888"
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"
+
+  fixed:
+    build:
+      context: .
+      args:
+        VNU_VERSION: "26.12.22"
+    image: ghsa-h42g-x9f9-rgvr-fixed:26.12.22
+    ports:
+      - "127.0.0.1:28191:8888"
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"
